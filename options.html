@@ -1,0 +1,188 @@
+<!doctype html>
+<!-- Text comes from _locales through data-i18n="<message key>"; options.js fills it in. -->
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>YouTube Lyrics Overlay</title>
+    <!-- content.css styles the live preview with the overlay's own rules. -->
+    <link rel="stylesheet" href="content.css" />
+    <link rel="stylesheet" href="options.css" />
+  </head>
+  <body>
+    <main>
+      <header class="page-head">
+        <img src="icons/icon128.png" alt="" width="44" height="44" />
+        <div>
+          <h1>YouTube Lyrics Overlay</h1>
+          <p data-i18n="optIntro"></p>
+        </div>
+      </header>
+
+      <!-- Every control is named after the setting it edits (see DEFAULTS in lib/settings.js). -->
+      <section aria-labelledby="h-source">
+        <h2 id="h-source" data-i18n="srcHeading"></h2>
+        <p class="lead">
+          <span data-i18n="srcLead"></span>
+          <a href="https://lrclib.net" target="_blank" rel="noreferrer">lrclib.net</a>
+        </p>
+        <label class="check">
+          <input type="checkbox" name="preferTraditional" />
+          <span data-i18n="preferTraditional"></span>
+        </label>
+      </section>
+
+      <section aria-labelledby="h-ai">
+        <h2 id="h-ai" data-i18n="aiHeading"></h2>
+        <p class="lead" data-i18n="aiLead"></p>
+
+        <fieldset class="segmented">
+          <legend class="sr-only" data-i18n="aiProvider"></legend>
+          <label><input type="radio" name="provider" value="none" /><span data-i18n="aiOff"></span></label>
+          <label><input type="radio" name="provider" value="anthropic" /><span>Claude</span></label>
+          <label><input type="radio" name="provider" value="openai" /><span>OpenAI</span></label>
+          <label><input type="radio" name="provider" value="custom" /><span data-i18n="providerCustom"></span></label>
+        </fieldset>
+
+        <div class="provider-panel" data-provider="anthropic" hidden>
+          <div class="field">
+            <label for="anthropicKey">Claude API key</label>
+            <div class="key-row">
+              <input type="password" id="anthropicKey" name="anthropicKey" placeholder="sk-ant-…" autocomplete="off" spellcheck="false" />
+              <button type="button" data-reveal="anthropicKey" data-i18n="show"></button>
+            </div>
+            <p class="hint">
+              <span data-i18n="anthropicKeyHint"></span>
+              <a href="https://platform.claude.com/settings/keys" target="_blank" rel="noreferrer">platform.claude.com/settings/keys</a>
+            </p>
+          </div>
+          <div class="field">
+            <label for="anthropicModel" data-i18n="model"></label>
+            <select id="anthropicModel" name="anthropicModel"></select>
+            <p class="hint models-status" role="status"></p>
+          </div>
+        </div>
+
+        <div class="provider-panel" data-provider="openai" hidden>
+          <div class="field">
+            <label for="openaiKey">OpenAI API key</label>
+            <div class="key-row">
+              <input type="password" id="openaiKey" name="openaiKey" placeholder="sk-…" autocomplete="off" spellcheck="false" />
+              <button type="button" data-reveal="openaiKey" data-i18n="show"></button>
+            </div>
+            <p class="hint">
+              <span data-i18n="openaiKeyHint"></span>
+              <a href="https://platform.openai.com/api-keys" target="_blank" rel="noreferrer">platform.openai.com/api-keys</a>
+            </p>
+          </div>
+          <div class="field">
+            <label for="openaiModel" data-i18n="model"></label>
+            <select id="openaiModel" name="openaiModel"></select>
+            <p class="hint models-status" role="status"></p>
+            <p class="hint" data-i18n="openaiModelHint"></p>
+          </div>
+        </div>
+
+        <div class="provider-panel" data-provider="custom" hidden>
+          <fieldset class="field">
+            <legend data-i18n="customFormat"></legend>
+            <label class="check">
+              <input type="radio" name="customFormat" value="openai" />
+              <span><span data-i18n="formatOpenai"></span><small>POST {URL}/chat/completions</small></span>
+            </label>
+            <label class="check">
+              <input type="radio" name="customFormat" value="anthropic" />
+              <span><span data-i18n="formatAnthropic"></span><small>POST {URL}/messages</small></span>
+            </label>
+          </fieldset>
+          <div class="field">
+            <label for="customUrl" data-i18n="customUrl"></label>
+            <input type="url" id="customUrl" name="customUrl" placeholder="https://openrouter.ai/api/v1" autocomplete="off" spellcheck="false" />
+            <p class="hint" data-i18n="customUrlHint"></p>
+          </div>
+          <div class="field">
+            <label for="customKey" data-i18n="customKey"></label>
+            <div class="key-row">
+              <input type="password" id="customKey" name="customKey" autocomplete="off" spellcheck="false" />
+              <button type="button" data-reveal="customKey" data-i18n="show"></button>
+            </div>
+            <p class="hint" data-i18n="customKeyHint"></p>
+          </div>
+          <div class="field">
+            <label for="customModel" data-i18n="model"></label>
+            <input type="text" id="customModel" name="customModel" list="customModels" autocomplete="off" spellcheck="false" />
+            <datalist id="customModels"></datalist>
+            <p class="hint models-status" role="status"></p>
+            <p class="hint" data-i18n="customModelHint"></p>
+          </div>
+        </div>
+
+        <div class="provider-panel" data-provider="any" hidden>
+          <fieldset class="field">
+            <legend data-i18n="aiMode"></legend>
+            <label class="check">
+              <input type="radio" name="aiMode" value="fallback" />
+              <span><span data-i18n="modeFallback"></span><small data-i18n="modeFallbackNote"></small></span>
+            </label>
+            <label class="check">
+              <input type="radio" name="aiMode" value="always" />
+              <span><span data-i18n="modeAlways"></span><small data-i18n="modeAlwaysNote"></small></span>
+            </label>
+          </fieldset>
+          <div class="button-row">
+            <button type="button" id="test" class="primary" data-i18n="test"></button>
+            <span class="hint" data-i18n="testHint"></span>
+          </div>
+          <pre id="testResult" class="test-result" hidden></pre>
+        </div>
+
+        <p class="hint privacy" data-i18n="keyPrivacy"></p>
+      </section>
+
+      <section aria-labelledby="h-display">
+        <h2 id="h-display" data-i18n="displayHeading"></h2>
+        <div class="field slider">
+          <label for="fontScale" data-i18n="fontScale"></label>
+          <input type="range" id="fontScale" name="fontScale" min="0.7" max="1.6" step="0.05" />
+          <output for="fontScale"></output>
+        </div>
+        <div class="field slider">
+          <label for="widthPct" data-i18n="widthPct"></label>
+          <input type="range" id="widthPct" name="widthPct" min="26" max="55" step="1" />
+          <output for="widthPct"></output>
+        </div>
+        <div class="field slider">
+          <label for="dim" data-i18n="dim"></label>
+          <input type="range" id="dim" name="dim" min="0" max="1.4" step="0.05" />
+          <output for="dim"></output>
+        </div>
+        <div class="preview" aria-hidden="true">
+          <div class="ytlo-root is-open" id="preview" data-view="lyrics">
+            <div class="ytlo-shade"></div>
+            <div class="ytlo-body">
+              <div class="ytlo-lines">
+                <div class="ytlo-line" data-d="1" data-i18n="previewPrev"></div>
+                <div class="ytlo-line is-active" data-i18n="previewCurrent"></div>
+                <div class="ytlo-line" data-d="1" data-i18n="previewNext"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="hint" data-i18n="displayHint"></p>
+      </section>
+
+      <section aria-labelledby="h-cache">
+        <h2 id="h-cache" data-i18n="cacheHeading"></h2>
+        <p class="lead" data-i18n="cacheLead"></p>
+        <div class="button-row">
+          <button type="button" id="clearCache" data-i18n="clearCache"></button>
+          <span class="hint" id="cacheStatus" role="status"></span>
+        </div>
+      </section>
+    </main>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="i18n.js"></script>
+    <script type="module" src="options.js"></script>
+  </body>
+</html>

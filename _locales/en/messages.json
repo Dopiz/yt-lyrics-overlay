@@ -1,0 +1,308 @@
+{
+  "extDescription": {
+    "message": "Adds a lyrics button to the YouTube player and shows synced lyrics over the right side of the video."
+  },
+  "actionTitle": {
+    "message": "YouTube Lyrics Overlay settings"
+  },
+  "lyrics": {
+    "message": "Lyrics"
+  },
+  "offsetReset": {
+    "message": "Lyrics timing offset (click to reset)"
+  },
+  "offsetLater": {
+    "message": "Show lyrics later"
+  },
+  "offsetEarlier": {
+    "message": "Show lyrics earlier"
+  },
+  "changeSong": {
+    "message": "Change version or search manually"
+  },
+  "closeLyrics": {
+    "message": "Close lyrics"
+  },
+  "back": {
+    "message": "Back"
+  },
+  "searchPlaceholder": {
+    "message": "Artist - Title"
+  },
+  "searchLabel": {
+    "message": "Search lyrics"
+  },
+  "search": {
+    "message": "Search"
+  },
+  "loading": {
+    "message": "Finding lyrics"
+  },
+  "loadingAfterAd": {
+    "message": "Lyrics will load after the ad"
+  },
+  "errorTitle": {
+    "message": "Couldn't load lyrics"
+  },
+  "retry": {
+    "message": "Retry"
+  },
+  "notFoundTitle": {
+    "message": "No lyrics found for this song"
+  },
+  "notSong": {
+    "message": "The AI judged that this video is not a single song."
+  },
+  "identifiedAs": {
+    "message": "Identified as: $1"
+  },
+  "aiFailed": {
+    "message": "AI identification failed: $1"
+  },
+  "aiHint": {
+    "message": "Set up an AI service in the settings to let AI identify hard-to-parse video titles."
+  },
+  "manualSearch": {
+    "message": "Search manually"
+  },
+  "openSettings": {
+    "message": "Open settings"
+  },
+  "plainNote": {
+    "message": "Only plain-text lyrics are available for this song, without timing"
+  },
+  "otherVersions": {
+    "message": "Other possible versions"
+  },
+  "searching": {
+    "message": "Searching…"
+  },
+  "foundCount": {
+    "message": "$1 results"
+  },
+  "noResults": {
+    "message": "No matching lyrics. Try another spelling, for example the track name only."
+  },
+  "tagWordSync": {
+    "message": "Word-synced"
+  },
+  "tagSynced": {
+    "message": "Synced"
+  },
+  "tagPlain": {
+    "message": "Plain text"
+  },
+  "err_no_response": {
+    "message": "The extension did not respond."
+  },
+  "err_extension_updated": {
+    "message": "The extension was updated. Reload this page."
+  },
+  "err_lrclib_unreachable": {
+    "message": "Couldn't reach the lyrics service."
+  },
+  "err_lyrics_gone": {
+    "message": "This lyrics entry no longer exists."
+  },
+  "err_bad_request": {
+    "message": "Invalid request."
+  },
+  "err_unknown": {
+    "message": "Unexpected error: $1"
+  },
+  "err_ai_not_configured": {
+    "message": "Choose an AI service and fill in its settings first."
+  },
+  "err_ai_timeout": {
+    "message": "$1 timed out."
+  },
+  "err_ai_network": {
+    "message": "Couldn't connect to $1."
+  },
+  "err_ai_auth": {
+    "message": "The API key is invalid or lacks permission ($1)."
+  },
+  "err_ai_model": {
+    "message": "Model not found. Check the model name ($1)."
+  },
+  "err_ai_rate": {
+    "message": "Too many requests, or the account is out of credit ($1)."
+  },
+  "err_ai_server": {
+    "message": "The AI service is temporarily unavailable ($1)."
+  },
+  "err_ai_rejected": {
+    "message": "The AI service rejected the request ($1)."
+  },
+  "err_ai_refusal": {
+    "message": "The model declined the request."
+  },
+  "err_ai_truncated": {
+    "message": "The model's output was cut off."
+  },
+  "optIntro": {
+    "message": "Press the Lyrics button in the YouTube player's control bar and synced lyrics appear on the right side of the video."
+  },
+  "srcHeading": {
+    "message": "Lyrics source"
+  },
+  "srcLead": {
+    "message": "Lyrics come from LRCLIB, a free database that needs no API key. Most songs have line-by-line timing and some have word-by-word timing. This source alone is enough; the AI settings below are optional."
+  },
+  "preferTraditional": {
+    "message": "When a song has several versions, prefer Traditional Chinese lyrics"
+  },
+  "aiHeading": {
+    "message": "AI song identification (optional)"
+  },
+  "aiLead": {
+    "message": "Some video titles are hard to split into artist and track by rules alone. With an AI service set up, the AI turns the title into an artist and a track name, which are then searched on LRCLIB. The AI only identifies the song; it does not write lyrics."
+  },
+  "aiProvider": {
+    "message": "AI service"
+  },
+  "aiOff": {
+    "message": "Off"
+  },
+  "show": {
+    "message": "Show"
+  },
+  "hide": {
+    "message": "Hide"
+  },
+  "anthropicKeyHint": {
+    "message": "Create one in the Claude Console. API usage is billed to the Console account, separately from a claude.ai subscription."
+  },
+  "openaiKeyHint": {
+    "message": "Create one on the OpenAI Platform."
+  },
+  "model": {
+    "message": "Model"
+  },
+  "openaiModelHint": {
+    "message": "Needs a model that supports Structured Outputs (JSON Schema)."
+  },
+  "aiMode": {
+    "message": "When to use AI"
+  },
+  "modeFallback": {
+    "message": "Only when the rules find no lyrics"
+  },
+  "modeFallbackNote": {
+    "message": "Most videos use no API credits"
+  },
+  "modeAlways": {
+    "message": "Always identify with AI first"
+  },
+  "modeAlwaysNote": {
+    "message": "More accurate; one API call per new video"
+  },
+  "test": {
+    "message": "Test connection"
+  },
+  "testing": {
+    "message": "Testing…"
+  },
+  "testHint": {
+    "message": "Makes one real API call with a sample title."
+  },
+  "testOk": {
+    "message": "Success ($1, $2 s)"
+  },
+  "testInput": {
+    "message": "Input title: $1"
+  },
+  "testOutput": {
+    "message": "AI returned: $1"
+  },
+  "testNotSong": {
+    "message": "not a single song"
+  },
+  "testFailed": {
+    "message": "Failed: $1"
+  },
+  "keyPrivacy": {
+    "message": "API keys are stored only in this browser's extension storage and sent only to the AI service you choose. YouTube pages cannot read them."
+  },
+  "displayHeading": {
+    "message": "Display"
+  },
+  "fontScale": {
+    "message": "Font size"
+  },
+  "widthPct": {
+    "message": "Lyrics panel width"
+  },
+  "dim": {
+    "message": "Background gradient strength"
+  },
+  "previewPrev": {
+    "message": "The previous line"
+  },
+  "previewCurrent": {
+    "message": "The line being sung"
+  },
+  "previewNext": {
+    "message": "The next line"
+  },
+  "displayHint": {
+    "message": "Turn the lyrics off and on again on YouTube to apply changes."
+  },
+  "cacheHeading": {
+    "message": "Cache"
+  },
+  "cacheLead": {
+    "message": "Lyrics you have looked up and your timing offsets are kept on this device (up to 60 videos), so reopening a video needs no new search."
+  },
+  "clearCache": {
+    "message": "Clear cache"
+  },
+  "cacheCleared": {
+    "message": "Cleared $1 entries"
+  },
+  "saved": {
+    "message": "Saved"
+  },
+  "providerCustom": {
+    "message": "Custom"
+  },
+  "customFormat": {
+    "message": "API format"
+  },
+  "formatOpenai": {
+    "message": "OpenAI-compatible"
+  },
+  "formatAnthropic": {
+    "message": "Claude-compatible"
+  },
+  "customUrl": {
+    "message": "Base URL"
+  },
+  "customUrlHint": {
+    "message": "Up to and including the version segment, for example https://openrouter.ai/api/v1 or http://localhost:11434/v1. The API key is sent to this address."
+  },
+  "customKey": {
+    "message": "API key"
+  },
+  "customKeyHint": {
+    "message": "Leave empty if the endpoint needs no key."
+  },
+  "customModelHint": {
+    "message": "Type the model name, or pick one once the list has loaded."
+  },
+  "modelsLoading": {
+    "message": "Loading the model list…"
+  },
+  "modelsLoaded": {
+    "message": "$1 models available"
+  },
+  "modelsFailed": {
+    "message": "Couldn't load the model list: $1"
+  },
+  "err_ai_bad_reply": {
+    "message": "The AI returned a reply in an unexpected format."
+  },
+  "err_ai_busy": {
+    "message": "Too many AI lookups in a short time. Try again in a minute."
+  }
+}

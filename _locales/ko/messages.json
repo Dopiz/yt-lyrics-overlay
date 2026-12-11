@@ -1,0 +1,308 @@
+{
+  "extDescription": {
+    "message": "YouTube 플레이어에 가사 버튼을 추가하고 싱크된 가사를 영상 오른쪽에 겹쳐 보여 줍니다."
+  },
+  "actionTitle": {
+    "message": "YouTube Lyrics Overlay 설정"
+  },
+  "lyrics": {
+    "message": "가사"
+  },
+  "offsetReset": {
+    "message": "가사 타이밍 보정(클릭하면 초기화)"
+  },
+  "offsetLater": {
+    "message": "가사를 늦게 표시"
+  },
+  "offsetEarlier": {
+    "message": "가사를 빨리 표시"
+  },
+  "changeSong": {
+    "message": "버전 변경 또는 직접 검색"
+  },
+  "closeLyrics": {
+    "message": "가사 닫기"
+  },
+  "back": {
+    "message": "뒤로"
+  },
+  "searchPlaceholder": {
+    "message": "아티스트 - 곡명"
+  },
+  "searchLabel": {
+    "message": "가사 검색"
+  },
+  "search": {
+    "message": "검색"
+  },
+  "loading": {
+    "message": "가사를 찾는 중"
+  },
+  "loadingAfterAd": {
+    "message": "광고가 끝나면 가사를 불러옵니다"
+  },
+  "errorTitle": {
+    "message": "가사를 불러오지 못했습니다"
+  },
+  "retry": {
+    "message": "다시 시도"
+  },
+  "notFoundTitle": {
+    "message": "이 곡의 가사를 찾지 못했습니다"
+  },
+  "notSong": {
+    "message": "AI가 이 영상을 단일 곡이 아니라고 판단했습니다."
+  },
+  "identifiedAs": {
+    "message": "인식 결과: $1"
+  },
+  "aiFailed": {
+    "message": "AI 인식 실패: $1"
+  },
+  "aiHint": {
+    "message": "설정에서 AI 서비스를 설정하면 복잡한 영상 제목을 AI가 인식합니다."
+  },
+  "manualSearch": {
+    "message": "직접 검색"
+  },
+  "openSettings": {
+    "message": "설정 열기"
+  },
+  "plainNote": {
+    "message": "이 곡은 타이밍 정보가 없는 텍스트 가사만 있습니다"
+  },
+  "otherVersions": {
+    "message": "다른 후보"
+  },
+  "searching": {
+    "message": "검색 중…"
+  },
+  "foundCount": {
+    "message": "$1건 찾음"
+  },
+  "noResults": {
+    "message": "일치하는 가사가 없습니다. 곡명만 입력하는 등 다른 표기로 시도해 보세요."
+  },
+  "tagWordSync": {
+    "message": "단어 단위 싱크"
+  },
+  "tagSynced": {
+    "message": "싱크"
+  },
+  "tagPlain": {
+    "message": "텍스트만"
+  },
+  "err_no_response": {
+    "message": "확장 프로그램이 응답하지 않습니다."
+  },
+  "err_extension_updated": {
+    "message": "확장 프로그램이 업데이트되었습니다. 이 페이지를 새로고침하세요."
+  },
+  "err_lrclib_unreachable": {
+    "message": "가사 서비스에 연결하지 못했습니다."
+  },
+  "err_lyrics_gone": {
+    "message": "이 가사 항목은 더 이상 존재하지 않습니다."
+  },
+  "err_bad_request": {
+    "message": "잘못된 요청입니다."
+  },
+  "err_unknown": {
+    "message": "예기치 않은 오류: $1"
+  },
+  "err_ai_not_configured": {
+    "message": "먼저 AI 서비스를 선택하고 설정을 입력하세요."
+  },
+  "err_ai_timeout": {
+    "message": "$1 응답 시간이 초과되었습니다."
+  },
+  "err_ai_network": {
+    "message": "$1에 연결하지 못했습니다."
+  },
+  "err_ai_auth": {
+    "message": "API 키가 잘못되었거나 권한이 없습니다($1)."
+  },
+  "err_ai_model": {
+    "message": "모델을 찾을 수 없습니다. 모델 이름을 확인하세요($1)."
+  },
+  "err_ai_rate": {
+    "message": "요청이 너무 많거나 크레딧이 부족합니다($1)."
+  },
+  "err_ai_server": {
+    "message": "AI 서비스를 일시적으로 사용할 수 없습니다($1)."
+  },
+  "err_ai_rejected": {
+    "message": "AI 서비스가 요청을 거부했습니다($1)."
+  },
+  "err_ai_refusal": {
+    "message": "모델이 요청을 거절했습니다."
+  },
+  "err_ai_truncated": {
+    "message": "모델 출력이 중간에 잘렸습니다."
+  },
+  "optIntro": {
+    "message": "YouTube 플레이어 컨트롤 바의 가사 버튼을 누르면 싱크된 가사가 영상 오른쪽에 표시됩니다."
+  },
+  "srcHeading": {
+    "message": "가사 출처"
+  },
+  "srcLead": {
+    "message": "가사는 LRCLIB에서 가져옵니다. 무료이며 API 키가 필요 없습니다. 대부분의 곡에 줄 단위, 일부 곡에는 단어 단위 타이밍이 있습니다. 이것만으로 동작하며 아래 AI 설정은 선택 사항입니다."
+  },
+  "preferTraditional": {
+    "message": "여러 버전이 있으면 번체 중국어 가사를 우선"
+  },
+  "aiHeading": {
+    "message": "AI 곡 인식(선택 사항)"
+  },
+  "aiLead": {
+    "message": "규칙만으로는 아티스트와 곡명을 나누기 어려운 영상 제목이 있습니다. AI 서비스를 설정하면 AI가 제목을 아티스트와 곡명으로 정리한 뒤 LRCLIB에서 검색합니다. AI는 어떤 곡인지만 인식하며 가사를 만들지 않습니다."
+  },
+  "aiProvider": {
+    "message": "AI 서비스"
+  },
+  "aiOff": {
+    "message": "사용 안 함"
+  },
+  "show": {
+    "message": "표시"
+  },
+  "hide": {
+    "message": "숨기기"
+  },
+  "anthropicKeyHint": {
+    "message": "Claude Console에서 만듭니다. API 사용료는 Console 계정에 청구되며 claude.ai 구독과는 별개입니다."
+  },
+  "openaiKeyHint": {
+    "message": "OpenAI Platform에서 만듭니다."
+  },
+  "model": {
+    "message": "모델"
+  },
+  "openaiModelHint": {
+    "message": "Structured Outputs(JSON Schema)를 지원하는 모델이 필요합니다."
+  },
+  "aiMode": {
+    "message": "AI 사용 시점"
+  },
+  "modeFallback": {
+    "message": "규칙으로 가사를 찾지 못했을 때만"
+  },
+  "modeFallbackNote": {
+    "message": "대부분의 영상에서는 API 요금이 들지 않습니다"
+  },
+  "modeAlways": {
+    "message": "항상 AI로 먼저 인식"
+  },
+  "modeAlwaysNote": {
+    "message": "더 정확하며 새 영상마다 API를 한 번 호출합니다"
+  },
+  "test": {
+    "message": "연결 테스트"
+  },
+  "testing": {
+    "message": "테스트 중…"
+  },
+  "testHint": {
+    "message": "샘플 제목으로 실제 API를 한 번 호출합니다."
+  },
+  "testOk": {
+    "message": "성공($1, $2초)"
+  },
+  "testInput": {
+    "message": "입력 제목: $1"
+  },
+  "testOutput": {
+    "message": "AI 응답: $1"
+  },
+  "testNotSong": {
+    "message": "단일 곡이 아님"
+  },
+  "testFailed": {
+    "message": "실패: $1"
+  },
+  "keyPrivacy": {
+    "message": "API 키는 이 브라우저의 확장 프로그램 저장소에만 저장되고 선택한 AI 서비스로만 전송됩니다. YouTube 페이지에서는 읽을 수 없습니다."
+  },
+  "displayHeading": {
+    "message": "표시"
+  },
+  "fontScale": {
+    "message": "글자 크기"
+  },
+  "widthPct": {
+    "message": "가사 영역 너비"
+  },
+  "dim": {
+    "message": "배경 그라데이션 농도"
+  },
+  "previewPrev": {
+    "message": "이전 가사 줄"
+  },
+  "previewCurrent": {
+    "message": "지금 부르는 줄"
+  },
+  "previewNext": {
+    "message": "다음 가사 줄"
+  },
+  "displayHint": {
+    "message": "변경 사항을 적용하려면 YouTube에서 가사를 껐다가 다시 켜세요."
+  },
+  "cacheHeading": {
+    "message": "캐시"
+  },
+  "cacheLead": {
+    "message": "찾은 가사와 타이밍 보정 값은 이 기기에 저장됩니다(최대 60개 영상). 같은 영상을 다시 열어도 새로 검색하지 않습니다."
+  },
+  "clearCache": {
+    "message": "캐시 지우기"
+  },
+  "cacheCleared": {
+    "message": "$1건을 지웠습니다"
+  },
+  "saved": {
+    "message": "저장됨"
+  },
+  "providerCustom": {
+    "message": "사용자 지정"
+  },
+  "customFormat": {
+    "message": "API 형식"
+  },
+  "formatOpenai": {
+    "message": "OpenAI 호환"
+  },
+  "formatAnthropic": {
+    "message": "Claude 호환"
+  },
+  "customUrl": {
+    "message": "기본 URL"
+  },
+  "customUrlHint": {
+    "message": "버전 부분까지 입력합니다(예: https://openrouter.ai/api/v1, http://localhost:11434/v1). API 키는 이 주소로 전송됩니다."
+  },
+  "customKey": {
+    "message": "API 키"
+  },
+  "customKeyHint": {
+    "message": "키가 필요 없는 엔드포인트라면 비워 두세요."
+  },
+  "customModelHint": {
+    "message": "모델 이름을 입력하거나 목록이 로드된 뒤 선택하세요."
+  },
+  "modelsLoading": {
+    "message": "모델 목록을 불러오는 중…"
+  },
+  "modelsLoaded": {
+    "message": "사용할 수 있는 모델: $1개"
+  },
+  "modelsFailed": {
+    "message": "모델 목록을 불러오지 못했습니다: $1"
+  },
+  "err_ai_bad_reply": {
+    "message": "AI 응답 형식이 예상과 다릅니다."
+  },
+  "err_ai_busy": {
+    "message": "짧은 시간에 AI 인식 요청이 너무 많습니다. 1분 뒤에 다시 시도하세요."
+  }
+}

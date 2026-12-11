@@ -1,0 +1,506 @@
+/* ---- control-bar button ------------------------------------------------- */
+
+.ytp-button.ytlo-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  vertical-align: top;
+  position: relative;
+}
+
+.ytlo-btn svg {
+  width: 24px;
+  height: 24px;
+  fill: #fff;
+  pointer-events: none;
+}
+
+.ytp-big-mode .ytlo-btn svg {
+  width: 30px;
+  height: 30px;
+}
+
+/* "On" cue: a red bar under the icon, like YouTube's subtitles button. */
+.ytlo-btn-on {
+  position: absolute;
+  left: 50%;
+  top: calc(50% + 14px);
+  width: 20px;
+  height: 3px;
+  margin-left: -10px;
+  border-radius: 3px;
+  background: #f03;
+  opacity: 0;
+  transform: scaleX(0.3);
+  transition:
+    opacity 0.2s,
+    transform 0.2s;
+  pointer-events: none;
+}
+
+.ytlo-btn[aria-pressed='true'] .ytlo-btn-on {
+  opacity: 1;
+  transform: none;
+}
+
+.ytp-big-mode .ytlo-btn-on {
+  top: calc(50% + 18px);
+}
+
+/* ---- overlay ------------------------------------------------------------ */
+
+/* Custom properties set from script: --ytlo-h (player height), --ytlo-w, --ytlo-scale, --ytlo-dim. */
+.ytlo-root {
+  all: initial;
+  --ytlo-font: Roboto, system-ui, sans-serif;
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: clamp(260px, var(--ytlo-w, 38%), 720px);
+  z-index: 35; /* above the video and end cards, below the control bar and menus */
+  display: flex;
+  flex-direction: column;
+  pointer-events: none;
+  color: #fff;
+  font-family: 'YouTube Sans', var(--ytlo-font);
+  font-size: calc(clamp(13px, var(--ytlo-h, 500px) * 0.036, 34px) * var(--ytlo-scale, 1));
+  line-height: 1.3;
+  -webkit-font-smoothing: antialiased;
+  /* Closed: faded out, then taken out of hit-testing once the fade has finished. */
+  opacity: 0;
+  visibility: hidden;
+  transform: translateX(16px);
+  transition:
+    opacity 0.28s ease,
+    transform 0.28s cubic-bezier(0.2, 0.7, 0.2, 1),
+    visibility 0s 0.28s;
+}
+
+.ytlo-root.is-open {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+  transition-delay: 0s;
+}
+
+.ytlo-root * {
+  box-sizing: border-box;
+}
+
+/* Each view shows its own parts; the miniplayer shows none. */
+.ytlo-root.is-tiny,
+.ytlo-root:not([data-view='lyrics']) :is(.ytlo-sync-tools, .ytlo-meta, .ytlo-body),
+.ytlo-root[data-synced='0'] .ytlo-sync-tools,
+.ytlo-root:not([data-view='message'], [data-view='loading']) .ytlo-msg,
+.ytlo-root:not([data-view='search']) .ytlo-search,
+.ytlo-msg-detail:empty,
+.ytlo-search-status:empty {
+  display: none;
+}
+
+.ytlo-shade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to right,
+    rgba(6, 6, 10, 0) 0%,
+    rgba(6, 6, 10, calc(0.34 * var(--ytlo-dim, 1))) 32%,
+    rgba(6, 6, 10, calc(0.62 * var(--ytlo-dim, 1))) 68%,
+    rgba(6, 6, 10, calc(0.78 * var(--ytlo-dim, 1))) 100%
+  );
+}
+
+/* ---- header ------------------------------------------------------------- */
+
+.ytlo-head {
+  position: relative;
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
+  /* Start below the strip where YouTube shows its info-card teaser and top-right buttons. */
+  padding: 46px 14px 0 22%;
+  transition: opacity 0.25s ease;
+}
+
+/* Fade the header with the player chrome so only lyrics remain while watching. */
+.ytp-autohide .ytlo-root:not([data-view='search']) .ytlo-head {
+  opacity: 0;
+}
+
+.ytlo-tools,
+.ytlo-sync-tools {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  pointer-events: auto;
+}
+
+.ytlo-sync-tools {
+  margin-right: 6px;
+}
+
+.ytlo-icon-btn {
+  all: unset;
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  cursor: pointer;
+  opacity: 0.72;
+  transition:
+    opacity 0.15s,
+    background-color 0.15s;
+}
+
+.ytlo-icon-btn svg {
+  width: 18px;
+  height: 18px;
+  fill: #fff;
+}
+
+.ytlo-icon-btn:hover,
+.ytlo-icon-btn:focus-visible {
+  opacity: 1;
+  background: rgba(255, 255, 255, 0.16);
+}
+
+:is(.ytlo-icon-btn, .ytlo-chip, .ytlo-offset, .ytlo-result):focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 1px;
+}
+
+.ytlo-offset {
+  all: unset;
+  min-width: 50px;
+  padding: 2px 0;
+  text-align: center;
+  font: 500 12px/1.2 var(--ytlo-font);
+  font-variant-numeric: tabular-nums;
+  color: rgba(255, 255, 255, 0.82);
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.ytlo-meta {
+  max-width: 100%;
+  text-align: right;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.6);
+  pointer-events: none;
+}
+
+.ytlo-track,
+.ytlo-artist {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.ytlo-track {
+  font-size: max(12px, 0.62em);
+  font-weight: 600;
+}
+
+.ytlo-artist {
+  font-size: max(11px, 0.54em);
+  opacity: 0.7;
+}
+
+/* ---- lyrics ------------------------------------------------------------- */
+
+.ytlo-body {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: none;
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 14%, #000 72%, transparent 95%);
+  mask-image: linear-gradient(to bottom, transparent 0, #000 14%, #000 72%, transparent 95%);
+}
+
+.ytlo-body::-webkit-scrollbar {
+  display: none;
+}
+
+.ytlo-lines {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.72em;
+  padding: calc(var(--ytlo-h, 400px) * 0.3) 20px calc(var(--ytlo-h, 400px) * 0.55) 16%;
+}
+
+.ytlo-line {
+  max-width: 100%;
+  text-align: right;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  color: #fff;
+  opacity: 0.3;
+  transform: scale(0.88);
+  transform-origin: right center;
+  text-shadow:
+    0 1px 2px rgba(0, 0, 0, 0.55),
+    0 0 16px rgba(0, 0, 0, 0.4);
+  cursor: pointer;
+  pointer-events: auto;
+  transition:
+    opacity 0.4s ease,
+    transform 0.45s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+/* data-d is the distance from the active line. */
+.ytlo-line[data-d='1'] {
+  opacity: 0.56;
+}
+
+.ytlo-line[data-d='2'] {
+  opacity: 0.42;
+}
+
+.ytlo-line:hover {
+  opacity: 0.85;
+}
+
+.ytlo-line.is-active {
+  opacity: 1;
+  transform: none;
+}
+
+.ytlo-line.is-gap {
+  opacity: 0.22;
+  letter-spacing: 0.3em;
+}
+
+.ytlo-line.is-gap.is-active {
+  opacity: 0.8;
+}
+
+/* Word-timed lyrics: unsung words of the current line wait at half strength. */
+.ytlo-line.is-active .ytlo-w {
+  opacity: 0.42;
+  transition: opacity 0.16s linear;
+}
+
+.ytlo-line.is-active .ytlo-w.is-sung {
+  opacity: 1;
+}
+
+/* Plain (untimed) lyrics read as a scrolling sheet. */
+.ytlo-root[data-synced='0'] .ytlo-lines {
+  gap: 0.4em;
+  padding-top: calc(var(--ytlo-h, 400px) * 0.12);
+}
+
+.ytlo-root[data-synced='0'] .ytlo-line {
+  font-size: 0.8em;
+  font-weight: 600;
+  opacity: 0.92;
+  transform: none;
+  cursor: default;
+}
+
+.ytlo-line.is-blank {
+  height: 0.6em;
+}
+
+.ytlo-note {
+  margin-bottom: 0.8em;
+  font-size: max(11px, 0.5em);
+  opacity: 0.62;
+  text-align: right;
+}
+
+/* ---- status message ----------------------------------------------------- */
+
+.ytlo-msg {
+  position: relative;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 8px;
+  padding: 0 22px 18% 20%;
+  text-align: right;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.6);
+}
+
+.ytlo-msg-title {
+  font-size: max(15px, 0.9em);
+  font-weight: 700;
+}
+
+.ytlo-root[data-view='loading'] .ytlo-msg-title {
+  opacity: 0.85;
+}
+
+.ytlo-root[data-view='loading'] .ytlo-msg-title::after {
+  content: '…';
+  animation: ytlo-pulse 1.2s ease-in-out infinite;
+}
+
+@keyframes ytlo-pulse {
+  50% {
+    opacity: 0.2;
+  }
+}
+
+.ytlo-msg-detail {
+  font-size: max(12px, 0.58em);
+  line-height: 1.5;
+  white-space: pre-line;
+  opacity: 0.78;
+}
+
+.ytlo-msg-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 6px;
+  pointer-events: auto;
+}
+
+.ytlo-chip {
+  all: unset;
+  padding: 7px 14px;
+  border-radius: 999px;
+  font: 500 13px/1 var(--ytlo-font);
+  color: #fff;
+  background: rgba(255, 255, 255, 0.16);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.15s;
+}
+
+.ytlo-chip:hover {
+  background: rgba(255, 255, 255, 0.28);
+}
+
+.ytlo-chip-solid {
+  color: #0f0f0f;
+  background: #fff;
+}
+
+.ytlo-chip-solid:hover {
+  background: #e6e6e6;
+}
+
+/* ---- version picker and manual search ----------------------------------- */
+
+.ytlo-search {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: min(calc(100% - 24px), 400px);
+  margin: 8px 12px 72px auto;
+  padding: 10px;
+  border-radius: 14px;
+  background: rgba(14, 14, 18, 0.78);
+  backdrop-filter: blur(14px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.35);
+  pointer-events: auto;
+}
+
+.ytlo-search-form {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+}
+
+.ytlo-input {
+  all: unset;
+  flex: 1;
+  min-width: 0;
+  height: 32px;
+  padding: 0 12px;
+  border-radius: 999px;
+  font: 400 13px/32px var(--ytlo-font);
+  color: #fff;
+  background: rgba(0, 0, 0, 0.5);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.28);
+  cursor: text;
+}
+
+.ytlo-input::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.ytlo-input:focus {
+  box-shadow: inset 0 0 0 2px #fff;
+}
+
+.ytlo-search-status {
+  padding: 0 4px;
+  font: 400 12px/1.4 var(--ytlo-font);
+  color: rgba(255, 255, 255, 0.7);
+  text-align: right;
+}
+
+.ytlo-results {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.3) transparent;
+}
+
+.ytlo-result {
+  all: unset;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 7px 10px;
+  border-radius: 8px;
+  font-family: var(--ytlo-font);
+  text-align: right;
+  cursor: pointer;
+  transition: background-color 0.12s;
+}
+
+.ytlo-result:hover {
+  background: rgba(255, 255, 255, 0.14);
+}
+
+.ytlo-result.is-current {
+  background: rgba(255, 255, 255, 0.1);
+  box-shadow: inset -3px 0 0 #fff;
+}
+
+.ytlo-result-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.ytlo-result-sub {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.66);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ytlo-root,
+  .ytlo-line,
+  .ytlo-line .ytlo-w {
+    transition: none;
+  }
+
+  .ytlo-root[data-view='loading'] .ytlo-msg-title::after {
+    animation: none;
+  }
+}

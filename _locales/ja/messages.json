@@ -1,0 +1,308 @@
+{
+  "extDescription": {
+    "message": "YouTube プレーヤーに歌詞ボタンを追加し、同期した歌詞を動画の右側に重ねて表示します。"
+  },
+  "actionTitle": {
+    "message": "YouTube Lyrics Overlay の設定"
+  },
+  "lyrics": {
+    "message": "歌詞"
+  },
+  "offsetReset": {
+    "message": "歌詞のタイミング補正（クリックでリセット）"
+  },
+  "offsetLater": {
+    "message": "歌詞を遅らせる"
+  },
+  "offsetEarlier": {
+    "message": "歌詞を早める"
+  },
+  "changeSong": {
+    "message": "バージョンを変更／手動で検索"
+  },
+  "closeLyrics": {
+    "message": "歌詞を閉じる"
+  },
+  "back": {
+    "message": "戻る"
+  },
+  "searchPlaceholder": {
+    "message": "アーティスト - 曲名"
+  },
+  "searchLabel": {
+    "message": "歌詞を検索"
+  },
+  "search": {
+    "message": "検索"
+  },
+  "loading": {
+    "message": "歌詞を検索中"
+  },
+  "loadingAfterAd": {
+    "message": "広告の終了後に歌詞を読み込みます"
+  },
+  "errorTitle": {
+    "message": "歌詞を読み込めませんでした"
+  },
+  "retry": {
+    "message": "再試行"
+  },
+  "notFoundTitle": {
+    "message": "この曲の歌詞が見つかりません"
+  },
+  "notSong": {
+    "message": "AI はこの動画を単独の楽曲ではないと判断しました。"
+  },
+  "identifiedAs": {
+    "message": "判定結果：$1"
+  },
+  "aiFailed": {
+    "message": "AI による判定に失敗しました：$1"
+  },
+  "aiHint": {
+    "message": "設定で AI サービスを設定すると、複雑な動画タイトルを AI が判定します。"
+  },
+  "manualSearch": {
+    "message": "手動で検索"
+  },
+  "openSettings": {
+    "message": "設定を開く"
+  },
+  "plainNote": {
+    "message": "この曲はタイミング情報のないテキスト歌詞のみです"
+  },
+  "otherVersions": {
+    "message": "ほかの候補"
+  },
+  "searching": {
+    "message": "検索中…"
+  },
+  "foundCount": {
+    "message": "$1 件見つかりました"
+  },
+  "noResults": {
+    "message": "一致する歌詞がありません。曲名だけにするなど、別の書き方をお試しください。"
+  },
+  "tagWordSync": {
+    "message": "単語単位で同期"
+  },
+  "tagSynced": {
+    "message": "同期"
+  },
+  "tagPlain": {
+    "message": "テキストのみ"
+  },
+  "err_no_response": {
+    "message": "拡張機能から応答がありません。"
+  },
+  "err_extension_updated": {
+    "message": "拡張機能が更新されました。このページを再読み込みしてください。"
+  },
+  "err_lrclib_unreachable": {
+    "message": "歌詞サービスに接続できませんでした。"
+  },
+  "err_lyrics_gone": {
+    "message": "この歌詞データは存在しません。"
+  },
+  "err_bad_request": {
+    "message": "無効なリクエストです。"
+  },
+  "err_unknown": {
+    "message": "予期しないエラー：$1"
+  },
+  "err_ai_not_configured": {
+    "message": "先に AI サービスを選び、設定を入力してください。"
+  },
+  "err_ai_timeout": {
+    "message": "$1 がタイムアウトしました。"
+  },
+  "err_ai_network": {
+    "message": "$1 に接続できませんでした。"
+  },
+  "err_ai_auth": {
+    "message": "API キーが無効か、権限がありません（$1）。"
+  },
+  "err_ai_model": {
+    "message": "モデルが見つかりません。モデル名を確認してください（$1）。"
+  },
+  "err_ai_rate": {
+    "message": "リクエストが多すぎるか、クレジットが不足しています（$1）。"
+  },
+  "err_ai_server": {
+    "message": "AI サービスが一時的に利用できません（$1）。"
+  },
+  "err_ai_rejected": {
+    "message": "AI サービスがリクエストを拒否しました（$1）。"
+  },
+  "err_ai_refusal": {
+    "message": "モデルがリクエストを拒否しました。"
+  },
+  "err_ai_truncated": {
+    "message": "モデルの出力が途中で切れました。"
+  },
+  "optIntro": {
+    "message": "YouTube プレーヤーのコントロールバーにある「歌詞」ボタンを押すと、同期した歌詞が動画の右側に表示されます。"
+  },
+  "srcHeading": {
+    "message": "歌詞の取得元"
+  },
+  "srcLead": {
+    "message": "歌詞は LRCLIB から取得します。無料で API キーは不要です。多くの曲に行単位、一部の曲には単語単位のタイミングがあります。これだけで動作し、以下の AI 設定は任意です。"
+  },
+  "preferTraditional": {
+    "message": "複数のバージョンがある場合は繁体字中国語の歌詞を優先する"
+  },
+  "aiHeading": {
+    "message": "AI による楽曲の判定（任意）"
+  },
+  "aiLead": {
+    "message": "動画タイトルによっては、ルールだけではアーティストと曲名に分けられません。AI サービスを設定すると、AI がタイトルをアーティスト名と曲名に整理し、LRCLIB で検索します。AI は曲を判定するだけで、歌詞は生成しません。"
+  },
+  "aiProvider": {
+    "message": "AI サービス"
+  },
+  "aiOff": {
+    "message": "使用しない"
+  },
+  "show": {
+    "message": "表示"
+  },
+  "hide": {
+    "message": "非表示"
+  },
+  "anthropicKeyHint": {
+    "message": "Claude Console で作成します。API の利用料は Console アカウントに請求され、claude.ai のサブスクリプションとは別です。"
+  },
+  "openaiKeyHint": {
+    "message": "OpenAI Platform で作成します。"
+  },
+  "model": {
+    "message": "モデル"
+  },
+  "openaiModelHint": {
+    "message": "Structured Outputs（JSON Schema）に対応したモデルが必要です。"
+  },
+  "aiMode": {
+    "message": "AI を使うタイミング"
+  },
+  "modeFallback": {
+    "message": "ルールで歌詞が見つからないときだけ"
+  },
+  "modeFallbackNote": {
+    "message": "ほとんどの動画では API 料金がかかりません"
+  },
+  "modeAlways": {
+    "message": "毎回まず AI で判定する"
+  },
+  "modeAlwaysNote": {
+    "message": "より正確。新しい動画ごとに API を 1 回呼び出します"
+  },
+  "test": {
+    "message": "接続をテスト"
+  },
+  "testing": {
+    "message": "テスト中…"
+  },
+  "testHint": {
+    "message": "サンプルのタイトルで実際に API を 1 回呼び出します。"
+  },
+  "testOk": {
+    "message": "成功（$1、$2 秒）"
+  },
+  "testInput": {
+    "message": "入力タイトル：$1"
+  },
+  "testOutput": {
+    "message": "AI の応答：$1"
+  },
+  "testNotSong": {
+    "message": "単独の楽曲ではありません"
+  },
+  "testFailed": {
+    "message": "失敗：$1"
+  },
+  "keyPrivacy": {
+    "message": "API キーはこのブラウザーの拡張機能ストレージにのみ保存され、選択した AI サービスにのみ送信されます。YouTube のページからは読み取れません。"
+  },
+  "displayHeading": {
+    "message": "表示"
+  },
+  "fontScale": {
+    "message": "文字サイズ"
+  },
+  "widthPct": {
+    "message": "歌詞エリアの幅"
+  },
+  "dim": {
+    "message": "背景グラデーションの濃さ"
+  },
+  "previewPrev": {
+    "message": "前の行の歌詞"
+  },
+  "previewCurrent": {
+    "message": "いま歌っている行"
+  },
+  "previewNext": {
+    "message": "次の行の歌詞"
+  },
+  "displayHint": {
+    "message": "変更を反映するには、YouTube で歌詞をいったんオフにしてからオンにしてください。"
+  },
+  "cacheHeading": {
+    "message": "キャッシュ"
+  },
+  "cacheLead": {
+    "message": "検索した歌詞とタイミング補正はこの端末に保存されます（最大 60 本）。同じ動画を開き直しても再検索は不要です。"
+  },
+  "clearCache": {
+    "message": "キャッシュを消去"
+  },
+  "cacheCleared": {
+    "message": "$1 件を消去しました"
+  },
+  "saved": {
+    "message": "保存しました"
+  },
+  "providerCustom": {
+    "message": "カスタム"
+  },
+  "customFormat": {
+    "message": "API 形式"
+  },
+  "formatOpenai": {
+    "message": "OpenAI 互換"
+  },
+  "formatAnthropic": {
+    "message": "Claude 互換"
+  },
+  "customUrl": {
+    "message": "ベース URL"
+  },
+  "customUrlHint": {
+    "message": "バージョン部分まで入力します（例：https://openrouter.ai/api/v1、http://localhost:11434/v1）。API キーはこのアドレスに送信されます。"
+  },
+  "customKey": {
+    "message": "API キー"
+  },
+  "customKeyHint": {
+    "message": "キーが不要なエンドポイントでは空欄のままにします。"
+  },
+  "customModelHint": {
+    "message": "モデル名を入力するか、一覧の読み込み後に選択します。"
+  },
+  "modelsLoading": {
+    "message": "モデル一覧を読み込み中…"
+  },
+  "modelsLoaded": {
+    "message": "利用できるモデル：$1 件"
+  },
+  "modelsFailed": {
+    "message": "モデル一覧を読み込めませんでした：$1"
+  },
+  "err_ai_bad_reply": {
+    "message": "AI の応答が想定外の形式でした。"
+  },
+  "err_ai_busy": {
+    "message": "短時間に AI の判定回数が多すぎます。1 分後にもう一度お試しください。"
+  }
+}

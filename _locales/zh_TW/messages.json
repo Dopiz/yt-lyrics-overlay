@@ -1,0 +1,308 @@
+{
+  "extDescription": {
+    "message": "在 YouTube 播放器加一顆歌詞按鈕，把同步歌詞疊在影片右側。"
+  },
+  "actionTitle": {
+    "message": "YouTube Lyrics Overlay 設定"
+  },
+  "lyrics": {
+    "message": "歌詞"
+  },
+  "offsetReset": {
+    "message": "歌詞時間校正（點一下歸零）"
+  },
+  "offsetLater": {
+    "message": "歌詞慢一點"
+  },
+  "offsetEarlier": {
+    "message": "歌詞快一點"
+  },
+  "changeSong": {
+    "message": "換一個版本或手動搜尋"
+  },
+  "closeLyrics": {
+    "message": "關閉歌詞"
+  },
+  "back": {
+    "message": "返回"
+  },
+  "searchPlaceholder": {
+    "message": "歌手 - 歌名"
+  },
+  "searchLabel": {
+    "message": "搜尋歌詞"
+  },
+  "search": {
+    "message": "搜尋"
+  },
+  "loading": {
+    "message": "正在找歌詞"
+  },
+  "loadingAfterAd": {
+    "message": "廣告結束後載入歌詞"
+  },
+  "errorTitle": {
+    "message": "載入歌詞時發生錯誤"
+  },
+  "retry": {
+    "message": "重試"
+  },
+  "notFoundTitle": {
+    "message": "找不到這首歌的歌詞"
+  },
+  "notSong": {
+    "message": "AI 判斷這支影片不是單一歌曲。"
+  },
+  "identifiedAs": {
+    "message": "辨識為：$1"
+  },
+  "aiFailed": {
+    "message": "AI 辨識失敗：$1"
+  },
+  "aiHint": {
+    "message": "在設定頁設定 AI 服務，可以讓 AI 協助辨識複雜的影片標題。"
+  },
+  "manualSearch": {
+    "message": "手動搜尋"
+  },
+  "openSettings": {
+    "message": "開啟設定"
+  },
+  "plainNote": {
+    "message": "這首歌只有純文字歌詞，沒有時間軸"
+  },
+  "otherVersions": {
+    "message": "其他可能的版本"
+  },
+  "searching": {
+    "message": "搜尋中…"
+  },
+  "foundCount": {
+    "message": "找到 $1 筆"
+  },
+  "noResults": {
+    "message": "沒有符合的歌詞，換個寫法試試（例如只打歌名）"
+  },
+  "tagWordSync": {
+    "message": "逐字同步"
+  },
+  "tagSynced": {
+    "message": "同步"
+  },
+  "tagPlain": {
+    "message": "純文字"
+  },
+  "err_no_response": {
+    "message": "擴充功能沒有回應。"
+  },
+  "err_extension_updated": {
+    "message": "擴充功能已更新，請重新整理這個頁面。"
+  },
+  "err_lrclib_unreachable": {
+    "message": "歌詞服務連線失敗。"
+  },
+  "err_lyrics_gone": {
+    "message": "這筆歌詞已不存在。"
+  },
+  "err_bad_request": {
+    "message": "請求無效。"
+  },
+  "err_unknown": {
+    "message": "發生未預期的錯誤：$1"
+  },
+  "err_ai_not_configured": {
+    "message": "請先選擇 AI 服務並填好設定。"
+  },
+  "err_ai_timeout": {
+    "message": "$1 回應逾時。"
+  },
+  "err_ai_network": {
+    "message": "無法連線到 $1。"
+  },
+  "err_ai_auth": {
+    "message": "API key 無效或沒有權限（$1）。"
+  },
+  "err_ai_model": {
+    "message": "找不到這個模型，請檢查模型名稱（$1）。"
+  },
+  "err_ai_rate": {
+    "message": "請求過於頻繁或額度不足（$1）。"
+  },
+  "err_ai_server": {
+    "message": "AI 服務暫時異常（$1）。"
+  },
+  "err_ai_rejected": {
+    "message": "AI 服務拒絕了請求（$1）。"
+  },
+  "err_ai_refusal": {
+    "message": "模型拒絕了這個請求。"
+  },
+  "err_ai_truncated": {
+    "message": "模型輸出被截斷。"
+  },
+  "optIntro": {
+    "message": "在 YouTube 播放器的控制列按「歌詞」按鈕，歌詞會同步顯示在影片右側。"
+  },
+  "srcHeading": {
+    "message": "歌詞來源"
+  },
+  "srcLead": {
+    "message": "歌詞來自 LRCLIB，免費、不需要 API key，大部分歌曲都有逐行時間軸，部分還有逐字時間軸。只用這個來源就能運作，下面的 AI 設定是選用的。"
+  },
+  "preferTraditional": {
+    "message": "同一首歌有多個版本時，優先選繁體中文歌詞"
+  },
+  "aiHeading": {
+    "message": "AI 辨識歌曲（選用）"
+  },
+  "aiLead": {
+    "message": "有些影片標題很難用規則拆出歌手和歌名。設定 AI 服務後，AI 會把標題整理成歌手與歌名，再去 LRCLIB 搜尋。AI 只負責辨識是哪首歌，不產生歌詞。"
+  },
+  "aiProvider": {
+    "message": "AI 服務"
+  },
+  "aiOff": {
+    "message": "不使用"
+  },
+  "show": {
+    "message": "顯示"
+  },
+  "hide": {
+    "message": "隱藏"
+  },
+  "anthropicKeyHint": {
+    "message": "到 Claude Console 建立。API 用量由 Console 帳號計費，和 claude.ai 訂閱分開。"
+  },
+  "openaiKeyHint": {
+    "message": "到 OpenAI Platform 建立。"
+  },
+  "model": {
+    "message": "模型"
+  },
+  "openaiModelHint": {
+    "message": "需要支援 Structured Outputs（JSON Schema）的模型。"
+  },
+  "aiMode": {
+    "message": "什麼時候用 AI"
+  },
+  "modeFallback": {
+    "message": "規則找不到歌詞時才用"
+  },
+  "modeFallbackNote": {
+    "message": "大部分影片不會花到 API 費用"
+  },
+  "modeAlways": {
+    "message": "每次都先用 AI 辨識"
+  },
+  "modeAlwaysNote": {
+    "message": "較準，每支新影片呼叫一次 API"
+  },
+  "test": {
+    "message": "測試連線"
+  },
+  "testing": {
+    "message": "測試中…"
+  },
+  "testHint": {
+    "message": "會用一個範例標題實際呼叫一次 API。"
+  },
+  "testOk": {
+    "message": "成功（$1，$2 秒）"
+  },
+  "testInput": {
+    "message": "輸入標題：$1"
+  },
+  "testOutput": {
+    "message": "AI 回傳：$1"
+  },
+  "testNotSong": {
+    "message": "不是單一歌曲"
+  },
+  "testFailed": {
+    "message": "失敗：$1"
+  },
+  "keyPrivacy": {
+    "message": "API key 只存在這個瀏覽器的擴充功能儲存空間，只會送到你選的 AI 服務；YouTube 頁面讀不到。"
+  },
+  "displayHeading": {
+    "message": "顯示"
+  },
+  "fontScale": {
+    "message": "字體大小"
+  },
+  "widthPct": {
+    "message": "歌詞區寬度"
+  },
+  "dim": {
+    "message": "漸層背景濃度"
+  },
+  "previewPrev": {
+    "message": "上一句歌詞"
+  },
+  "previewCurrent": {
+    "message": "正在唱的這一句"
+  },
+  "previewNext": {
+    "message": "下一句歌詞"
+  },
+  "displayHint": {
+    "message": "改完後，在 YouTube 關掉再開一次歌詞就會套用。"
+  },
+  "cacheHeading": {
+    "message": "快取"
+  },
+  "cacheLead": {
+    "message": "找過的歌詞和你調過的時間校正會存在本機（最多 60 支影片），下次打開同一支影片不用重新搜尋。"
+  },
+  "clearCache": {
+    "message": "清除快取"
+  },
+  "cacheCleared": {
+    "message": "已清除 $1 筆"
+  },
+  "saved": {
+    "message": "已儲存"
+  },
+  "providerCustom": {
+    "message": "自訂"
+  },
+  "customFormat": {
+    "message": "API 格式"
+  },
+  "formatOpenai": {
+    "message": "OpenAI 相容"
+  },
+  "formatAnthropic": {
+    "message": "Claude 相容"
+  },
+  "customUrl": {
+    "message": "API 網址（Base URL）"
+  },
+  "customUrlHint": {
+    "message": "填到版本號那一段為止，例如 https://openrouter.ai/api/v1 或 http://localhost:11434/v1。API key 會送到這個網址。"
+  },
+  "customKey": {
+    "message": "API key"
+  },
+  "customKeyHint": {
+    "message": "如果這個服務不需要 key，可以留空。"
+  },
+  "customModelHint": {
+    "message": "直接輸入模型名稱，或等清單載入後從中選一個。"
+  },
+  "modelsLoading": {
+    "message": "正在讀取模型清單…"
+  },
+  "modelsLoaded": {
+    "message": "可用的模型共 $1 個"
+  },
+  "modelsFailed": {
+    "message": "讀不到模型清單：$1"
+  },
+  "err_ai_bad_reply": {
+    "message": "AI 回傳的內容格式不符預期。"
+  },
+  "err_ai_busy": {
+    "message": "短時間內 AI 辨識次數太多，請一分鐘後再試。"
+  }
+}
