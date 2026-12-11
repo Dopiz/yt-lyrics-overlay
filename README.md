@@ -64,6 +64,8 @@ API keys are stored in `chrome.storage.local`, readable only by the extension's 
 | `lib/ai.js` | AI requests, prompt, JSON Schema, model list |
 | `lib/settings.js` | Stored settings and their defaults |
 | `options.html`, `options.js`, `options.css` | Settings page |
+| `store-assets/` | Chrome Web Store listing: `store-listing.html` (copy-ready fields) and `render.mjs` (screenshots and promo tiles into `out/`). Not packaged |
+| `PRIVACY.md` | Privacy policy linked from the store listing |
 
 After changing code, press the reload button on the extension's card in `chrome://extensions`, then reload the YouTube tab.
 
