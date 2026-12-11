@@ -3,7 +3,7 @@
     "message": "Adds a lyrics button to the YouTube player and shows synced lyrics over the right side of the video."
   },
   "actionTitle": {
-    "message": "YouTube Lyrics Overlay settings"
+    "message": "Lyrics Overlay for YouTube settings"
   },
   "lyrics": {
     "message": "Lyrics"

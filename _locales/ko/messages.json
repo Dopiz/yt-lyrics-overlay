@@ -3,7 +3,7 @@
     "message": "YouTube 플레이어에 가사 버튼을 추가하고 싱크된 가사를 영상 오른쪽에 겹쳐 보여 줍니다."
   },
   "actionTitle": {
-    "message": "YouTube Lyrics Overlay 설정"
+    "message": "Lyrics Overlay for YouTube 설정"
   },
   "lyrics": {
     "message": "가사"

@@ -3,7 +3,7 @@
     "message": "YouTube プレーヤーに歌詞ボタンを追加し、同期した歌詞を動画の右側に重ねて表示します。"
   },
   "actionTitle": {
-    "message": "YouTube Lyrics Overlay の設定"
+    "message": "Lyrics Overlay for YouTube の設定"
   },
   "lyrics": {
     "message": "歌詞"

@@ -1,4 +1,4 @@
-# YouTube Lyrics Overlay
+# Lyrics Overlay for YouTube
 
 A Chrome extension that adds a lyrics button to the YouTube player. It finds the lyrics for the video and shows them over the right side of the picture on a translucent gradient, following playback line by line (word by word where the data exists).
 
